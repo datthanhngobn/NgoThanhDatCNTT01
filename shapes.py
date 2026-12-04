@@ -45,7 +45,7 @@ def total_area(shapes: list) -> float:
 # test kế thừa
 # print(Square(3).area(), Circle(2).area(), Square(-1))
 
-
+# test đa hình
 # shapes = [Square(3), Circle(2)]
-shapes = []
-print(total_area(shapes))
+# shapes = []
+# print(total_area(shapes))
