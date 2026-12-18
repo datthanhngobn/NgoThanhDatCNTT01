@@ -13,12 +13,12 @@ print(f"Số điểm còn thiếu của môn dstt: {df["dstt"].isnull().sum()}")
 
 df["average"] = (df["giải tích"] + df["triết"] + df["dstt"]) / 3
 df["average"] = df["average"].fillna("thiếu")
-# print(df)
+print(df)
 
 df_filled = df.copy()
 subjects = ["giải tích", "triết", "dstt"]
 df_filled[subjects] = df_filled[subjects].fillna(df_filled[subjects].median())
-# print(df_filled)
+print(df_filled)
 
 print(df.groupby("class")["dstt"].agg(["count", "mean"]))
 
